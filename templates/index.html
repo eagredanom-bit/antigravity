@@ -4,6 +4,19 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Famous Quotes — 100 Timeless Words</title>
+  <script>
+    (() => {
+      try {
+        const saved = localStorage.getItem("famous-quotes-theme");
+        const prefersDark =
+          window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+        const theme = saved === "dark" || saved === "light" ? saved : prefersDark ? "dark" : "light";
+        document.documentElement.dataset.theme = theme;
+      } catch {
+        document.documentElement.dataset.theme = "light";
+      }
+    })();
+  </script>
   <link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}">
   <script defer src="{{ url_for('static', filename='js/app.js') }}"></script>
 </head>
@@ -15,7 +28,22 @@
           <p class="eyebrow">Curated Collection</p>
           <h1 class="site-title">Famous Quotes</h1>
         </div>
-        <div class="collection-pill" id="collection-badge">{{ total_quotes }} Curated Quotes</div>
+        <div class="header-controls">
+          <div class="collection-pill" id="collection-badge">{{ total_quotes }} Curated Quotes</div>
+          <button
+            type="button"
+            id="theme-toggle"
+            class="theme-toggle"
+            role="switch"
+            aria-checked="false"
+            aria-label="Toggle dark mode"
+          >
+            <span class="theme-toggle-track" aria-hidden="true">
+              <span class="theme-toggle-thumb"></span>
+            </span>
+            <span id="theme-toggle-label" class="theme-toggle-label">Light</span>
+          </button>
+        </div>
       </div>
       <p class="site-subtitle">
         Discover a random quote or narrow the collection by author and category.
@@ -56,7 +84,7 @@
             <span>New Random Quote</span>
             <kbd class="shortcut-key" aria-hidden="true">R</kbd>
           </button>
-          <button type="button" id="copy-btn" class="btn btn-secondary">Copy Quote</button>
+          <button type="button" id="copy-btn" class="btn btn-secondary">Copy to Clipboard</button>
         </div>
       </section>
 
@@ -108,7 +136,12 @@
       <section class="results-section" aria-label="Matching quotes">
         <div class="results-header">
           <h2 class="results-title">Matching Quotes</h2>
-          <p id="results-count" class="results-count">Loading...</p>
+          <div class="results-meta">
+            <p id="results-count" class="results-count">Loading...</p>
+            <button type="button" id="export-csv-btn" class="btn btn-secondary btn-sm">
+              Export to CSV
+            </button>
+          </div>
         </div>
         <div id="results-list" class="results-grid"></div>
         <div id="results-empty" class="empty-state empty-state-compact" hidden>

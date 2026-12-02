@@ -2,6 +2,9 @@
 
 from __future__ import annotations
 
+import csv
+import io
+
 import pytest
 
 from app import create_app
@@ -176,3 +179,53 @@ def test_random_quote_returns_404_when_no_matches(client) -> None:
     data = res.get_json()
     assert data["matching_count"] == 0
     assert "error" in data
+
+
+def test_ui_includes_theme_toggle_export_and_copy_controls(client) -> None:
+    html = client.get("/").get_data(as_text=True)
+    assert 'id="theme-toggle"' in html
+    assert 'role="switch"' in html
+    assert 'id="export-csv-btn"' in html
+    assert "Export to CSV" in html
+    assert "Copy to Clipboard" in html
+
+    css = client.get("/static/css/styles.css").get_data(as_text=True)
+    assert ':root[data-theme="dark"]' in css
+
+    js = client.get("/static/js/app.js").get_data(as_text=True)
+    assert "data-copy-quote-id" in js or "copyQuoteId" in js
+
+
+def test_export_csv_unfiltered(client) -> None:
+    res = client.get("/api/quotes/export.csv")
+    assert res.status_code == 200
+    assert res.mimetype == "text/csv"
+    assert 'filename="famous-quotes.csv"' in res.headers["Content-Disposition"]
+
+    rows = list(csv.reader(io.StringIO(res.get_data(as_text=True))))
+    assert rows[0] == ["id", "text", "author", "categories"]
+    assert len(rows) == 101
+    assert rows[1][0] == "1"
+    assert rows[1][2] == "Albert Einstein"
+
+
+def test_export_csv_filtered(client) -> None:
+    res = client.get(
+        "/api/quotes/export.csv",
+        query_string={"author": "einstein", "category": "Creativity & Art"},
+    )
+    assert res.status_code == 200
+    assert 'filename="famous-quotes-filtered.csv"' in res.headers["Content-Disposition"]
+
+    rows = list(csv.reader(io.StringIO(res.get_data(as_text=True))))
+    assert rows[0] == ["id", "text", "author", "categories"]
+    assert len(rows) == 2
+    assert rows[1][2] == "Albert Einstein"
+    assert "Creativity & Art" in rows[1][3]
+
+
+def test_export_csv_empty_filter_returns_header_only(client) -> None:
+    res = client.get("/api/quotes/export.csv", query_string={"author": "NoSuchAuthorXYZ"})
+    assert res.status_code == 200
+    rows = list(csv.reader(io.StringIO(res.get_data(as_text=True))))
+    assert rows == [["id", "text", "author", "categories"]]

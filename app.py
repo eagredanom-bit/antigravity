@@ -2,6 +2,8 @@
 
 from __future__ import annotations
 
+import csv
+import io
 import os
 from pathlib import Path
 from typing import Any
@@ -82,6 +84,38 @@ def create_app(quotes_path: Path | None = None) -> Flask:
                 404,
             )
         return jsonify({"quote": quote, "matching_count": matching_count})
+
+    @app.get("/api/quotes/export.csv")
+    def api_export_csv() -> Response:
+        author = request.args.get("author", "").strip() or None
+        categories = _parse_categories()
+        quotes = service.filter_quotes(author=author, categories=categories)
+
+        buffer = io.StringIO()
+        writer = csv.writer(buffer)
+        writer.writerow(["id", "text", "author", "categories"])
+        for quote in quotes:
+            writer.writerow(
+                [
+                    quote["id"],
+                    quote["text"],
+                    quote["author"],
+                    "; ".join(quote["categories"]),
+                ]
+            )
+
+        filename = (
+            "famous-quotes-filtered.csv"
+            if (author or categories)
+            else "famous-quotes.csv"
+        )
+        return Response(
+            buffer.getvalue(),
+            mimetype="text/csv; charset=utf-8",
+            headers={
+                "Content-Disposition": f'attachment; filename="{filename}"',
+            },
+        )
 
     return app
 
