@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Famous Quotes — 100 Timeless Words</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}">
+  <script defer src="{{ url_for('static', filename='js/app.js') }}"></script>
+</head>
+<body>
+  <div class="page-shell">
+    <header class="site-header">
+      <div class="header-inner">
+        <div>
+          <p class="eyebrow">Curated Collection</p>
+          <h1 class="site-title">Famous Quotes</h1>
+        </div>
+        <div class="collection-pill" id="collection-badge">{{ total_quotes }} Curated Quotes</div>
+      </div>
+      <p class="site-subtitle">
+        Discover a random quote or narrow the collection by author and category.
+      </p>
+    </header>
+
+    <main class="main-content">
+      <!-- Featured Random Quote Hero Card -->
+      <section class="hero-card" id="hero-section" aria-label="Featured random quote" aria-live="polite">
+        <div class="hero-meta">
+          <span class="pool-status" id="pool-status">Loading random quote...</span>
+          <span class="quote-number" id="hero-id" hidden></span>
+        </div>
+
+        <div id="hero-content" class="hero-content">
+          <blockquote id="hero-quote" class="hero-quote">Loading...</blockquote>
+          <div class="hero-attribution">
+            <button
+              type="button"
+              id="hero-author"
+              class="author-link"
+              title="Filter quotes by this author"
+            ></button>
+          </div>
+          <div id="hero-categories" class="tag-list" aria-label="Quote categories"></div>
+        </div>
+
+        <div id="hero-empty" class="empty-state" hidden>
+          <p class="empty-title">No quotes match your current filters.</p>
+          <p class="empty-hint">Try broadening your author search or selecting different categories.</p>
+          <button type="button" id="hero-reset-btn" class="btn btn-secondary">Reset Filters</button>
+        </div>
+
+        <div id="hero-error" class="error-banner" role="alert" hidden></div>
+
+        <div class="hero-actions">
+          <button type="button" id="random-btn" class="btn btn-primary">
+            <span>New Random Quote</span>
+            <kbd class="shortcut-key" aria-hidden="true">R</kbd>
+          </button>
+          <button type="button" id="copy-btn" class="btn btn-secondary">Copy Quote</button>
+        </div>
+      </section>
+
+      <!-- Search & Filter Controls -->
+      <section class="filter-panel" aria-label="Search and filter quotes">
+        <div class="filter-group">
+          <label class="filter-label" for="author-input">Search by author</label>
+          <div class="search-input-wrap">
+            <input
+              id="author-input"
+              class="search-input"
+              type="search"
+              list="author-suggestions"
+              placeholder="Type an author name (e.g., Albert Einstein, Maya Angelou, Mark Twain)..."
+              autocomplete="off"
+              spellcheck="false"
+            >
+            <button
+              type="button"
+              id="author-clear-btn"
+              class="input-clear-btn"
+              aria-label="Clear author search"
+              hidden
+            >&times;</button>
+          </div>
+          <datalist id="author-suggestions"></datalist>
+        </div>
+
+        <div class="filter-group">
+          <div class="filter-label-row">
+            <span class="filter-label" id="category-filter-label">Filter by categories</span>
+            <span class="filter-note">Select one or more (matches any selected)</span>
+          </div>
+          <div
+            id="category-chips"
+            class="chip-group"
+            role="group"
+            aria-labelledby="category-filter-label"
+          ></div>
+        </div>
+
+        <div id="active-filters-bar" class="active-filters-bar" hidden>
+          <span id="active-filters-text" class="active-filters-text"></span>
+          <button type="button" id="clear-filters-btn" class="btn-link">Clear all filters</button>
+        </div>
+      </section>
+
+      <!-- Matching Quotes Results List -->
+      <section class="results-section" aria-label="Matching quotes">
+        <div class="results-header">
+          <h2 class="results-title">Matching Quotes</h2>
+          <p id="results-count" class="results-count">Loading...</p>
+        </div>
+        <div id="results-list" class="results-grid"></div>
+        <div id="results-empty" class="empty-state empty-state-compact" hidden>
+          <p class="empty-title">No quotes to display.</p>
+          <p class="empty-hint">Clear or adjust the author and category filters above.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>
+        Tip: Click any quote card to feature it above, click an author or category tag to filter,
+        or press <kbd class="shortcut-key shortcut-key-inline">R</kbd> for a new random quote.
+      </p>
+    </footer>
+  </div>
+</body>
+</html>

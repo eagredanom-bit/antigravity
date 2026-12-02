@@ -1,0 +1,602 @@
+[
+  {
+    "id": 1,
+    "text": "Imagination is more important than knowledge. Knowledge is limited. Imagination encircles the world.",
+    "author": "Albert Einstein",
+    "categories": ["Science & Technology", "Creativity & Art"]
+  },
+  {
+    "id": 2,
+    "text": "Nothing in life is to be feared, it is only to be understood. Now is the time to understand more, so that we may fear less.",
+    "author": "Marie Curie",
+    "categories": ["Science & Technology", "Perseverance & Courage"]
+  },
+  {
+    "id": 3,
+    "text": "We can only see a short distance ahead, but we can see plenty there that needs to be done.",
+    "author": "Alan Turing",
+    "categories": ["Science & Technology", "Leadership & Action"]
+  },
+  {
+    "id": 4,
+    "text": "Somewhere, something incredible is waiting to be known.",
+    "author": "Carl Sagan",
+    "categories": ["Science & Technology", "Philosophy & Wisdom"]
+  },
+  {
+    "id": 5,
+    "text": "If I have seen further it is by standing on the shoulders of Giants.",
+    "author": "Isaac Newton",
+    "categories": ["Science & Technology", "Philosophy & Wisdom"]
+  },
+  {
+    "id": 6,
+    "text": "The first principle is that you must not fool yourself — and you are the easiest person to fool.",
+    "author": "Richard Feynman",
+    "categories": ["Science & Technology", "Philosophy & Wisdom"]
+  },
+  {
+    "id": 7,
+    "text": "The Analytical Engine weaves algebraical patterns just as the Jacquard loom weaves flowers and leaves.",
+    "author": "Ada Lovelace",
+    "categories": ["Science & Technology", "Creativity & Art"]
+  },
+  {
+    "id": 8,
+    "text": "The most dangerous phrase in the language is, 'We've always done it this way.'",
+    "author": "Grace Hopper",
+    "categories": ["Science & Technology", "Leadership & Action"]
+  },
+  {
+    "id": 9,
+    "text": "Any sufficiently advanced technology is indistinguishable from magic.",
+    "author": "Arthur C. Clarke",
+    "categories": ["Science & Technology", "Creativity & Art"]
+  },
+  {
+    "id": 10,
+    "text": "Remember to look up at the stars and not down at your feet.",
+    "author": "Stephen Hawking",
+    "categories": ["Science & Technology", "Life & Happiness"]
+  },
+  {
+    "id": 11,
+    "text": "Chance favors only the prepared mind.",
+    "author": "Louis Pasteur",
+    "categories": ["Science & Technology", "Perseverance & Courage"]
+  },
+  {
+    "id": 12,
+    "text": "A man who dares to waste one hour of time has not discovered the value of life.",
+    "author": "Charles Darwin",
+    "categories": ["Science & Technology", "Life & Happiness"]
+  },
+  {
+    "id": 13,
+    "text": "The present is theirs; the future, for which I really worked, is mine.",
+    "author": "Nikola Tesla",
+    "categories": ["Science & Technology", "Perseverance & Courage"]
+  },
+  {
+    "id": 14,
+    "text": "Try not to become a man of success, but rather try to become a man of value.",
+    "author": "Albert Einstein",
+    "categories": ["Philosophy & Wisdom", "Life & Happiness"]
+  },
+  {
+    "id": 15,
+    "text": "The important thing is not to stop questioning. Curiosity has its own reason for existing.",
+    "author": "Albert Einstein",
+    "categories": ["Science & Technology", "Philosophy & Wisdom"]
+  },
+  {
+    "id": 16,
+    "text": "The unexamined life is not worth living.",
+    "author": "Socrates",
+    "categories": ["Philosophy & Wisdom", "Life & Happiness"]
+  },
+  {
+    "id": 17,
+    "text": "All men by nature desire to know.",
+    "author": "Aristotle",
+    "categories": ["Philosophy & Wisdom", "Science & Technology"]
+  },
+  {
+    "id": 18,
+    "text": "The roots of education are bitter, but the fruit is sweet.",
+    "author": "Aristotle",
+    "categories": ["Philosophy & Wisdom", "Perseverance & Courage"]
+  },
+  {
+    "id": 19,
+    "text": "Courage is knowing what not to fear.",
+    "author": "Plato",
+    "categories": ["Philosophy & Wisdom", "Perseverance & Courage"]
+  },
+  {
+    "id": 20,
+    "text": "You have power over your mind — not outside events. Realize this, and you will find strength.",
+    "author": "Marcus Aurelius",
+    "categories": ["Philosophy & Wisdom", "Perseverance & Courage"]
+  },
+  {
+    "id": 21,
+    "text": "The impediment to action advances action. What stands in the way becomes the way.",
+    "author": "Marcus Aurelius",
+    "categories": ["Philosophy & Wisdom", "Leadership & Action"]
+  },
+  {
+    "id": 22,
+    "text": "We suffer more often in imagination than in reality.",
+    "author": "Seneca",
+    "categories": ["Philosophy & Wisdom", "Life & Happiness"]
+  },
+  {
+    "id": 23,
+    "text": "Luck is what happens when preparation meets opportunity.",
+    "author": "Seneca",
+    "categories": ["Philosophy & Wisdom", "Leadership & Action"]
+  },
+  {
+    "id": 24,
+    "text": "It's not what happens to you, but how you react to it that matters.",
+    "author": "Epictetus",
+    "categories": ["Philosophy & Wisdom", "Life & Happiness"]
+  },
+  {
+    "id": 25,
+    "text": "It does not matter how slowly you go as long as you do not stop.",
+    "author": "Confucius",
+    "categories": ["Philosophy & Wisdom", "Perseverance & Courage"]
+  },
+  {
+    "id": 26,
+    "text": "A journey of a thousand miles begins with a single step.",
+    "author": "Lao Tzu",
+    "categories": ["Philosophy & Wisdom", "Leadership & Action"]
+  },
+  {
+    "id": 27,
+    "text": "I think, therefore I am.",
+    "author": "René Descartes",
+    "categories": ["Philosophy & Wisdom"]
+  },
+  {
+    "id": 28,
+    "text": "He who has a why to live for can bear almost any how.",
+    "author": "Friedrich Nietzsche",
+    "categories": ["Philosophy & Wisdom", "Perseverance & Courage"]
+  },
+  {
+    "id": 29,
+    "text": "Life can only be understood backwards; but it must be lived forwards.",
+    "author": "Søren Kierkegaard",
+    "categories": ["Philosophy & Wisdom", "Life & Happiness"]
+  },
+  {
+    "id": 30,
+    "text": "Knowledge itself is power.",
+    "author": "Francis Bacon",
+    "categories": ["Philosophy & Wisdom", "Science & Technology"]
+  },
+  {
+    "id": 31,
+    "text": "To be yourself in a world that is constantly trying to make you something else is the greatest accomplishment.",
+    "author": "Ralph Waldo Emerson",
+    "categories": ["Philosophy & Wisdom", "Life & Happiness"]
+  },
+  {
+    "id": 32,
+    "text": "Go confidently in the direction of your dreams! Live the life you've imagined.",
+    "author": "Henry David Thoreau",
+    "categories": ["Life & Happiness", "Perseverance & Courage"]
+  },
+  {
+    "id": 33,
+    "text": "Inspiration exists, but it has to find you working.",
+    "author": "Pablo Picasso",
+    "categories": ["Creativity & Art", "Perseverance & Courage"]
+  },
+  {
+    "id": 34,
+    "text": "Great things are not done by impulse, but by a series of small things brought together.",
+    "author": "Vincent van Gogh",
+    "categories": ["Creativity & Art", "Perseverance & Courage"]
+  },
+  {
+    "id": 35,
+    "text": "Where the spirit does not work with the hand, there is no art.",
+    "author": "Leonardo da Vinci",
+    "categories": ["Creativity & Art", "Philosophy & Wisdom"]
+  },
+  {
+    "id": 36,
+    "text": "Feet, what do I need you for when I have wings to fly?",
+    "author": "Frida Kahlo",
+    "categories": ["Creativity & Art", "Perseverance & Courage"]
+  },
+  {
+    "id": 37,
+    "text": "You can't use up creativity. The more you use, the more you have.",
+    "author": "Maya Angelou",
+    "categories": ["Creativity & Art", "Literature & Language"]
+  },
+  {
+    "id": 38,
+    "text": "People will forget what you said, people will forget what you did, but people will never forget how you made them feel.",
+    "author": "Maya Angelou",
+    "categories": ["Life & Happiness", "Leadership & Action"]
+  },
+  {
+    "id": 39,
+    "text": "We delight in the beauty of the butterfly, but rarely admit the changes it has gone through to achieve that beauty.",
+    "author": "Maya Angelou",
+    "categories": ["Life & Happiness", "Perseverance & Courage"]
+  },
+  {
+    "id": 40,
+    "text": "Creativity takes courage.",
+    "author": "Henri Matisse",
+    "categories": ["Creativity & Art", "Perseverance & Courage"]
+  },
+  {
+    "id": 41,
+    "text": "I found I could say things with color and shapes that I couldn't say any other way — things I had no words for.",
+    "author": "Georgia O'Keeffe",
+    "categories": ["Creativity & Art"]
+  },
+  {
+    "id": 42,
+    "text": "Music is a higher revelation than all wisdom and philosophy.",
+    "author": "Ludwig van Beethoven",
+    "categories": ["Creativity & Art", "Philosophy & Wisdom"]
+  },
+  {
+    "id": 43,
+    "text": "Don't think about making art, just get it done. Let everyone else decide if it's good or bad, whether they love it or hate it.",
+    "author": "Andy Warhol",
+    "categories": ["Creativity & Art", "Leadership & Action"]
+  },
+  {
+    "id": 44,
+    "text": "The way to get started is to quit talking and begin doing.",
+    "author": "Walt Disney",
+    "categories": ["Leadership & Action", "Creativity & Art"]
+  },
+  {
+    "id": 45,
+    "text": "The only way to do great work is to love what you do.",
+    "author": "Steve Jobs",
+    "categories": ["Leadership & Action", "Creativity & Art"]
+  },
+  {
+    "id": 46,
+    "text": "Innovation distinguishes between a leader and a follower.",
+    "author": "Steve Jobs",
+    "categories": ["Science & Technology", "Leadership & Action"]
+  },
+  {
+    "id": 47,
+    "text": "Do what you can, with what you have, where you are.",
+    "author": "Theodore Roosevelt",
+    "categories": ["Leadership & Action", "Perseverance & Courage"]
+  },
+  {
+    "id": 48,
+    "text": "Believe you can and you're halfway there.",
+    "author": "Theodore Roosevelt",
+    "categories": ["Perseverance & Courage", "Leadership & Action"]
+  },
+  {
+    "id": 49,
+    "text": "No one can make you feel inferior without your consent.",
+    "author": "Eleanor Roosevelt",
+    "categories": ["Perseverance & Courage", "Life & Happiness"]
+  },
+  {
+    "id": 50,
+    "text": "The future belongs to those who believe in the beauty of their dreams.",
+    "author": "Eleanor Roosevelt",
+    "categories": ["Life & Happiness", "Leadership & Action"]
+  },
+  {
+    "id": 51,
+    "text": "The only thing we have to fear is fear itself.",
+    "author": "Franklin D. Roosevelt",
+    "categories": ["Leadership & Action", "Perseverance & Courage"]
+  },
+  {
+    "id": 52,
+    "text": "Whatever you are, be a good one.",
+    "author": "Abraham Lincoln",
+    "categories": ["Leadership & Action", "Life & Happiness"]
+  },
+  {
+    "id": 53,
+    "text": "Folks are usually about as happy as they make their minds up to be.",
+    "author": "Abraham Lincoln",
+    "categories": ["Life & Happiness", "Philosophy & Wisdom"]
+  },
+  {
+    "id": 54,
+    "text": "It always seems impossible until it's done.",
+    "author": "Nelson Mandela",
+    "categories": ["Perseverance & Courage", "Leadership & Action"]
+  },
+  {
+    "id": 55,
+    "text": "Education is the most powerful weapon which you can use to change the world.",
+    "author": "Nelson Mandela",
+    "categories": ["Leadership & Action", "Philosophy & Wisdom"]
+  },
+  {
+    "id": 56,
+    "text": "The time is always right to do what is right.",
+    "author": "Martin Luther King Jr.",
+    "categories": ["Leadership & Action", "Perseverance & Courage"]
+  },
+  {
+    "id": 57,
+    "text": "Darkness cannot drive out darkness; only light can do that. Hate cannot drive out hate; only love can do that.",
+    "author": "Martin Luther King Jr.",
+    "categories": ["Philosophy & Wisdom", "Leadership & Action"]
+  },
+  {
+    "id": 58,
+    "text": "Success is not final, failure is not fatal: it is the courage to continue that counts.",
+    "author": "Winston Churchill",
+    "categories": ["Perseverance & Courage", "Leadership & Action"]
+  },
+  {
+    "id": 59,
+    "text": "We make a living by what we get, but we make a life by what we give.",
+    "author": "Winston Churchill",
+    "categories": ["Life & Happiness", "Leadership & Action"]
+  },
+  {
+    "id": 60,
+    "text": "You must never be fearful about what you are doing when it is right.",
+    "author": "Rosa Parks",
+    "categories": ["Perseverance & Courage", "Leadership & Action"]
+  },
+  {
+    "id": 61,
+    "text": "One child, one teacher, one book, one pen can change the world.",
+    "author": "Malala Yousafzai",
+    "categories": ["Leadership & Action", "Literature & Language"]
+  },
+  {
+    "id": 62,
+    "text": "Tell me and I forget, teach me and I may remember, involve me and I learn.",
+    "author": "Benjamin Franklin",
+    "categories": ["Philosophy & Wisdom", "Leadership & Action"]
+  },
+  {
+    "id": 63,
+    "text": "An investment in knowledge pays the best interest.",
+    "author": "Benjamin Franklin",
+    "categories": ["Philosophy & Wisdom", "Science & Technology"]
+  },
+  {
+    "id": 64,
+    "text": "Alone we can do so little; together we can do so much.",
+    "author": "Helen Keller",
+    "categories": ["Leadership & Action", "Life & Happiness"]
+  },
+  {
+    "id": 65,
+    "text": "Life is either a daring adventure or nothing at all.",
+    "author": "Helen Keller",
+    "categories": ["Perseverance & Courage", "Life & Happiness"]
+  },
+  {
+    "id": 66,
+    "text": "I have not failed. I've just found 10,000 ways that won't work.",
+    "author": "Thomas A. Edison",
+    "categories": ["Science & Technology", "Perseverance & Courage"]
+  },
+  {
+    "id": 67,
+    "text": "Genius is one percent inspiration and ninety-nine percent perspiration.",
+    "author": "Thomas A. Edison",
+    "categories": ["Creativity & Art", "Perseverance & Courage"]
+  },
+  {
+    "id": 68,
+    "text": "The most difficult thing is the decision to act, the rest is merely tenacity.",
+    "author": "Amelia Earhart",
+    "categories": ["Perseverance & Courage", "Leadership & Action"]
+  },
+  {
+    "id": 69,
+    "text": "Every great dream begins with a dreamer.",
+    "author": "Harriet Tubman",
+    "categories": ["Perseverance & Courage", "Life & Happiness"]
+  },
+  {
+    "id": 70,
+    "text": "Don't count the days, make the days count.",
+    "author": "Muhammad Ali",
+    "categories": ["Perseverance & Courage", "Life & Happiness"]
+  },
+  {
+    "id": 71,
+    "text": "All the world's a stage, and all the men and women merely players.",
+    "author": "William Shakespeare",
+    "categories": ["Literature & Language", "Life & Happiness"]
+  },
+  {
+    "id": 72,
+    "text": "To thine own self be true.",
+    "author": "William Shakespeare",
+    "categories": ["Literature & Language", "Philosophy & Wisdom"]
+  },
+  {
+    "id": 73,
+    "text": "Brevity is the soul of wit.",
+    "author": "William Shakespeare",
+    "categories": ["Literature & Language", "Humor & Wit"]
+  },
+  {
+    "id": 74,
+    "text": "There is no charm equal to tenderness of heart.",
+    "author": "Jane Austen",
+    "categories": ["Literature & Language", "Life & Happiness"]
+  },
+  {
+    "id": 75,
+    "text": "I declare after all there is no enjoyment like reading!",
+    "author": "Jane Austen",
+    "categories": ["Literature & Language", "Life & Happiness"]
+  },
+  {
+    "id": 76,
+    "text": "Have a heart that never hardens, and a temper that never tires, and a touch that never hurts.",
+    "author": "Charles Dickens",
+    "categories": ["Literature & Language", "Life & Happiness"]
+  },
+  {
+    "id": 77,
+    "text": "Everyone thinks of changing the world, but no one thinks of changing himself.",
+    "author": "Leo Tolstoy",
+    "categories": ["Literature & Language", "Philosophy & Wisdom"]
+  },
+  {
+    "id": 78,
+    "text": "Beauty will save the world.",
+    "author": "Fyodor Dostoevsky",
+    "categories": ["Literature & Language", "Creativity & Art"]
+  },
+  {
+    "id": 79,
+    "text": "One cannot think well, love well, sleep well, if one has not dined well.",
+    "author": "Virginia Woolf",
+    "categories": ["Literature & Language", "Humor & Wit"]
+  },
+  {
+    "id": 80,
+    "text": "If there's a book that you want to read, but it hasn't been written yet, then you must write it.",
+    "author": "Toni Morrison",
+    "categories": ["Literature & Language", "Creativity & Art"]
+  },
+  {
+    "id": 81,
+    "text": "What matters in life is not what happens to you but what you remember and how you remember it.",
+    "author": "Gabriel García Márquez",
+    "categories": ["Literature & Language", "Life & Happiness"]
+  },
+  {
+    "id": 82,
+    "text": "I have always imagined that Paradise will be a kind of library.",
+    "author": "Jorge Luis Borges",
+    "categories": ["Literature & Language", "Creativity & Art"]
+  },
+  {
+    "id": 83,
+    "text": "Even the darkest night will end and the sun will rise.",
+    "author": "Victor Hugo",
+    "categories": ["Literature & Language", "Perseverance & Courage"]
+  },
+  {
+    "id": 84,
+    "text": "There is no friend as loyal as a book.",
+    "author": "Ernest Hemingway",
+    "categories": ["Literature & Language", "Life & Happiness"]
+  },
+  {
+    "id": 85,
+    "text": "So we beat on, boats against the current, borne back ceaselessly into the past.",
+    "author": "F. Scott Fitzgerald",
+    "categories": ["Literature & Language", "Philosophy & Wisdom"]
+  },
+  {
+    "id": 86,
+    "text": "Hope is the thing with feathers that perches in the soul.",
+    "author": "Emily Dickinson",
+    "categories": ["Literature & Language", "Perseverance & Courage"]
+  },
+  {
+    "id": 87,
+    "text": "Be yourself; everyone else is already taken.",
+    "author": "Oscar Wilde",
+    "categories": ["Humor & Wit", "Life & Happiness"]
+  },
+  {
+    "id": 88,
+    "text": "I can resist everything except temptation.",
+    "author": "Oscar Wilde",
+    "categories": ["Humor & Wit", "Literature & Language"]
+  },
+  {
+    "id": 89,
+    "text": "We are all in the gutter, but some of us are looking at the stars.",
+    "author": "Oscar Wilde",
+    "categories": ["Humor & Wit", "Philosophy & Wisdom"]
+  },
+  {
+    "id": 90,
+    "text": "The secret of getting ahead is getting started.",
+    "author": "Mark Twain",
+    "categories": ["Leadership & Action", "Humor & Wit"]
+  },
+  {
+    "id": 91,
+    "text": "If you tell the truth, you don't have to remember anything.",
+    "author": "Mark Twain",
+    "categories": ["Humor & Wit", "Philosophy & Wisdom"]
+  },
+  {
+    "id": 92,
+    "text": "Never put off till tomorrow what may be done day after tomorrow just as well.",
+    "author": "Mark Twain",
+    "categories": ["Humor & Wit"]
+  },
+  {
+    "id": 93,
+    "text": "Life isn't about finding yourself. Life is about creating yourself.",
+    "author": "George Bernard Shaw",
+    "categories": ["Life & Happiness", "Creativity & Art"]
+  },
+  {
+    "id": 94,
+    "text": "The single biggest problem in communication is the illusion that it has taken place.",
+    "author": "George Bernard Shaw",
+    "categories": ["Humor & Wit", "Leadership & Action"]
+  },
+  {
+    "id": 95,
+    "text": "Outside of a dog, a book is a man's best friend. Inside of a dog it's too dark to read.",
+    "author": "Groucho Marx",
+    "categories": ["Humor & Wit", "Literature & Language"]
+  },
+  {
+    "id": 96,
+    "text": "Wit has truth in it; wisecracking is simply calisthenics with words.",
+    "author": "Dorothy Parker",
+    "categories": ["Humor & Wit", "Literature & Language"]
+  },
+  {
+    "id": 97,
+    "text": "I love deadlines. I love the whooshing noise they make as they go by.",
+    "author": "Douglas Adams",
+    "categories": ["Humor & Wit", "Literature & Language"]
+  },
+  {
+    "id": 98,
+    "text": "We are what we pretend to be, so we must be careful about what we pretend to be.",
+    "author": "Kurt Vonnegut",
+    "categories": ["Literature & Language", "Philosophy & Wisdom"]
+  },
+  {
+    "id": 99,
+    "text": "A day without laughter is a day wasted.",
+    "author": "Charlie Chaplin",
+    "categories": ["Humor & Wit", "Life & Happiness"]
+  },
+  {
+    "id": 100,
+    "text": "Common sense is not so common.",
+    "author": "Voltaire",
+    "categories": ["Humor & Wit", "Philosophy & Wisdom"]
+  }
+]
